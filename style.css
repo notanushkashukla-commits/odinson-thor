@@ -1,0 +1,31 @@
+body {
+  font-family: "Caesar Dressing", system-ui;
+  background: #156b98;
+  color: #f5bd05;
+  margin: 0;
+  text-align: center;
+}
+header {
+  font-family: "Caesar Dressing", system-ui;
+  font-weight: 700;
+}
+h1 {
+  font-size: 48px;
+  color: #f5bd05;
+}
+
+h2 {
+  font-size: 32px;
+  color: white;
+}
+
+p {
+  font-size: 20px;
+  color: #f5bd05;
+  line-height: 1.6;
+}
+ul {
+  display: inline-block;
+  text-align: left;
+  font-size: 22px;
+}
