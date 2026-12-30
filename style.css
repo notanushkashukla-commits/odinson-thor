@@ -1,6 +1,6 @@
 body {
   font-family: "Caesar Dressing", system-ui;
-  background: #156b98;
+  background: #3f5a70;
   color: #f5bd05;
   margin: 0;
   text-align: center;
@@ -16,7 +16,7 @@ h1 {
 
 h2 {
   font-size: 32px;
-  color: white;
+  color: rgb(19, 129, 218);
 }
 
 p {
